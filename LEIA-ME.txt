@@ -1,0 +1,36 @@
+CONTROLE DE MANUTENÇÃO - MITRA ITAGUAÍ
+=====================================
+
+INSTALAR (uma vez só)
+1. Copie a pasta "ManutencaoMitra" do pen drive para:
+   C:\Users\MitraSk financ\Desktop\TREINAMENTO ESTELA
+2. Abra a pasta, clique com o botão direito em "ManutencaoMitra.exe"
+   > Enviar para > Área de trabalho (criar atalho).
+3. Abra pelo atalho. Na primeira vez o programa procura a planilha de
+   manutenção na pasta TREINAMENTO ESTELA. Se não achar, ele pergunta
+   onde ela está. Depois disso ele lembra sozinho.
+4. Se a planilha ainda não tiver as colunas novas, o programa pergunta se
+   pode prepará-la (faz um backup antes).
+   Se o Windows mostrar "O Windows protegeu o computador", clique em
+   "Mais informações" > "Executar assim mesmo". Só acontece na primeira vez.
+
+USAR
+- Tela inicial: lista do que está pendente. Vermelho = prazo vencido.
+- "+ Atualizar / Nova ocorrência" (ou duplo clique numa linha):
+    1. escolha o equipamento (ou "+ Novo equipamento");
+    2. escolha o que aconteceu;
+    3. preencha, confira o resumo e clique em "Salvar na planilha".
+- "Relatório do mês (PDF)": gera o PDF na pasta "relatorios".
+- "Histórico": mostra quem mudou o quê e quando.
+
+IMPORTANTE
+- Feche a planilha no Excel antes de salvar pelo programa. Se ela estiver
+  aberta, o programa avisa e pede para fechar.
+- A cada salvamento é feito um backup na pasta "backup" (ficam os 30
+  últimos). Para voltar atrás, basta copiar um backup no lugar da planilha.
+- As fotos ficam na pasta "fotos"; na planilha, a coluna FOTO tem o link.
+- Dá para continuar editando a planilha no Excel normalmente. Use as listas
+  das colunas STATUS, PRIORIDADE, TIPO e CATEGORIA para manter o padrão.
+
+Se algo der errado, o programa grava os detalhes no arquivo "erros.log"
+dentro da pasta do programa. Mande esse arquivo para a Neli.
